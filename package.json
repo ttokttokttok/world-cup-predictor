@@ -1,0 +1,29 @@
+{
+  "name": "world-cup-predictor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An AI match predictor for the 2026 World Cup, powered by live Apify scrapers.",
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p ${PORT:-3001}",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "apify-client": "^2.12.0",
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^0.40.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.5.0"
+  }
+}
